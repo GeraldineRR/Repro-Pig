@@ -3,10 +3,6 @@ import cors from 'cors'
 import db from './database/db.js'
 import porcinoRoutes from './routes/porcinoRoutes.js'
 import razaRoutes from './routes/razaRoutes.js'
-import NacimientoRoutes from './routes/NacimientoRoutes.js'
-import PartosRoutes from './routes/PartosRoutes.js'
-import responsablesRoutes from './routes/responsablesRoutes.js'
-import reproduccionesRoutes from './routes/reproduccionesRoutes.js'
 import dotenv from 'dotenv'
 import PorcinoModel from './models/porcinoModel.js'
 import RazaModel from './models/razaModel.js'
@@ -21,10 +17,6 @@ app.use(cors())
 
 app.use('/api/porcino', porcinoRoutes)
 app.use('/api/raza', razaRoutes)
-app.use('/api/Nacimiento',NacimientoRoutes)
-app.use('/api/Partos', PartosRoutes)
-app.use('/api/responsables', responsablesRoutes)
-app.use('/api/reproducciones', reproduccionesRoutes)
 
 
 try {
